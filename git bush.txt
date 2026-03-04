@@ -1,0 +1,115 @@
+user@DESKTOP-8RKQJFD MINGW64 ~
+$ pwd
+/c/Users/user
+
+user@DESKTOP-8RKQJFD MINGW64 ~
+$ ls
+ AppData/
+'Application Data'@
+ Contacts/
+ Cookies@
+ Desktop/
+ Documents/
+ Downloads/
+ Favorites/
+ Links/
+'Local Settings'@
+ Music/
+'My Documents'@
+ NTUSER.DAT
+ NTUSER.DAT{323c2b64-a918-11f0-b09d-f8fd94ab6c84}.TM.blf
+ NTUSER.DAT{323c2b64-a918-11f0-b09d-f8fd94ab6c84}.TMContainer00000000000000000001.regtrans-ms
+ NTUSER.DAT{323c2b64-a918-11f0-b09d-f8fd94ab6c84}.TMContainer00000000000000000002.regtrans-ms
+ NetHood@
+ OneDrive/
+ PrintHood@
+ Recent@
+'Saved Games'/
+ Searches/
+ SendTo@
+'Start Menu'@
+ Templates@
+ Videos/
+ anaconda3/
+ ntuser.dat.LOG1
+ ntuser.dat.LOG2
+ ntuser.ini
+
+user@DESKTOP-8RKQJFD MINGW64 ~
+$ ^C
+
+user@DESKTOP-8RKQJFD MINGW64 ~
+$ cd OneDrive/
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive
+$ ls
+ Desktop/    'Getting started with OneDrive.pdf'   Pictures/
+ Documents/  'Personal Vault.lnk'*                 desktop.ini
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive
+$ ^C
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive
+$ cd  Desktop
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop
+$ pwd
+/c/Users/user/OneDrive/Desktop
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop
+$ ls
+ AI-Navigator.lnk*                                 desktop.ini
+'Analytical & Critical Problem Solvability.pptx'   djang/
+'CH.NITHISH VARMA RESUME_22.docx'                  project/
+'Downloads - Shortcut.lnk'*                        softskilla/
+'Office 2016_Mar18'/                               varma.py/
+ RESUME_VARMA_icici.docx                           varma.sql/
+'Visual Studio Code.lnk'*                          varma_html/
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop
+$ ^C
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop
+$ cd  varma_html
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html
+$ ls
+Sumsung.html  exampleBlog.html  index.html  list.html  pdf/  video/
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html
+$ git init
+Initialized empty Git repository in C:/Users/user/OneDrive/Desktop/varma_html/.git/
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html (master)
+$ git add .
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html (master)
+$ git commit -m "commit"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'user@DESKTOP-8RKQJFD.(none)')
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html (master)
+$ ^C
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html (master)
+$  git config --global user.email "varmach65@gmail.com"
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html (master)
+$ ^C
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html (master)
+$  git config --global user.name "Nithish varma"
+
+user@DESKTOP-8RKQJFD MINGW64 ~/OneDrive/Desktop/varma_html (master)
+$
